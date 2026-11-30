@@ -82,3 +82,19 @@ Em cada número incluir separadamente:
 - **Saúde em Foco ATUALIZADA:** alimentação em dia de jogo, hidratos de carbono, hidratação e recuperação, substituindo o texto repetido de isquiotibiais. Fontes: https://bjsm.bmj.com/content/55/8/416 e https://pubmed.ncbi.nlm.nih.gov/34527279/
 - **Mitos e Verdades na versão revista:** cãibras/magnésio e sono/8h (mantidos da correção prévia da edição), mais a falsa necessidade universal de suplementos e a inexistência de refeição universal pré-jogo. Evitar reutilização nos próximos números.
 - **Multimédia:** preservadas imagens de arquivo já presentes na edição; criados gráficos HTML/CSS originais para percurso da Taça, finais e nutrição. Fotografias contemporâneas de agência só ligadas à origem, sem reprodução não licenciada.
+
+
+## Edição 30/11/2026 — publicada em recuperação manual depois de falha da automatização das 07h
+- **Capa:** Atlético CP 0–1 Lusitano de Évora, 29/11, jornada 10, Bura do Lusitano 39' (não confundir com homónimo do Atlético); crónica sobre adversário organizado, sem inferências de fadiga/lesões.
+- **Liga 3 A e B:** resultados integrais da 10.ª jornada e top 5 das classificações, verificadas em https://diadejogo.pt/liga-3, com ressalva quanto à classificação oficial FPF. Belenenses 24, Atlético 20, Paredes 25.
+- **Agenda:** Mafra–Atlético 06/12 às 20h; Sporting–Atlético 16/12 às 20h45, RTP/Sport TV, com fontes de CD Mafra, RTP e imprensa.
+- **O Atlético na Imprensa:** artigo de Francisco Guerra, Record 25/11, pp.23–24, sobre Janico e comparação com Iván Fresneda, resumo original e composição tipográfica; sem reutilizar fotografia do Record. Complementos Dia de Jogo, zerozero.
+- **Arquivo da Tapadinha:** conquista da Taça de Portugal de basquetebol 1953/54 e paralelo com duas finais do futebol; fotografia de pavilhão de 2014 e Campo da Tapadinha 1925 (ambas declaradas de arquivo). Fonte oficial https://www.atleticocp.pt/pt/palmares . NÃO repetir na próxima edição.
+- **Figuras da Tapadinha:** triatleta Sérgio Marques, prata europeia de longa distância 2016, vínculo documentado com apoio do Atlético em 2015 pelo Record; não afirmar sem fonte que representou o clube na prova de 2016. Fontes https://www.federacao-triatlo.pt/ftp2015/sergio-marques-vice-campeao-da-europa/ e https://www.record.pt/modalidades/triatlo/detalhe/sergio-marques-e-vanessa-pereira-sem-apoio-da-federacao . NÃO repetir.
+- **Memória da Bancada:** Alcântara, Museu da Carris, Santo Amaro, elétricos e evento de setembro de 2026 como memória cultural identificada, não notícia da semana.
+- **O que mudou no futebol?:** formato Liga 3 2026/27, duas séries de dez, quatro primeiros seguem para fase de campeão (FPF).
+- **Saúde em Foco:** prevenção de entorses do tornozelo, revisão Vasconcelos et al. 2018: RR 0,62, redução relativa 38%, 8 estudos e 1722 participantes; revisão Bellows/Wong e guideline BJSM. Sem casos clínicos identificáveis.
+- **Mitos e Verdades:** (1) equilíbrio só serve para ginastas — falso; (2) tornozeleira substitui treino — falso; (3) redução relativa 38% significa 38 lesões evitadas por cada 100 atletas — falso.
+- **Multimédia:** seis imagens de arquivo abertas ou com licença Creative Commons, autoria e licença identificadas; nenhum vídeo específico incorporado por falta de URL e permissão verificáveis.
+- **HTML:** edicoes/2026-11-30.html; índice index.html atualizado sem eliminar 09, 16 e 23/11. Commits de edição e índice confirmados; **estado de deploy Netlify requer confirmação separada**.
+- **Evitar repetição nas próximas edições:** Janico/Record sem novidade real; Sérgio Marques e Taça basquetebol 1953/54; museu Carris; prevenção de entorses e respetivos três mitos; explicação top 4 da Liga 3.
