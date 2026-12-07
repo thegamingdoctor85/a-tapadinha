@@ -98,3 +98,19 @@ Em cada número incluir separadamente:
 - **Multimédia:** seis imagens de arquivo abertas ou com licença Creative Commons, autoria e licença identificadas; nenhum vídeo específico incorporado por falta de URL e permissão verificáveis.
 - **HTML:** edicoes/2026-11-30.html; índice index.html atualizado sem eliminar 09, 16 e 23/11. Commits de edição e índice confirmados; **estado de deploy Netlify requer confirmação separada**.
 - **Evitar repetição nas próximas edições:** Janico/Record sem novidade real; Sérgio Marques e Taça basquetebol 1953/54; museu Carris; prevenção de entorses e respetivos três mitos; explicação top 4 da Liga 3.
+
+
+## Edição 07/12/2026 — semana 30/11–06/12
+- **Capa e crónica:** Mafra 2–1 Atlético, 06/12, 11.ª jornada Série B; Nicolas Souza 43', Leandro Alves 69', expulsão na reta final, Yacouba Maiga 90+3'. Atlético 20 pontos, Belenenses 24. Fontes: https://www.zerozero.pt/noticias/2026-12-06-cd-mafra-atletico-cp-cronica/1280205 e https://www.abola.pt/noticias/liga-3-surpresas-a-sul-paredes-ainda-mais-lider-a-norte-2026120617521629100 .
+- **À Lupa:** espaço antes do remate de longe, pressão e cobertura com dez jogadores; esquema genérico, não reconstrução.
+- **Liga 3:** dez resultados, 23 golos, cinco empates, quadros de pontos A/B com empates agrupados e correção do quadro ainda parcial de Dia de Jogo. https://diadejogo.pt/liga-3 .
+- **Taça e agenda:** seguimento com novidade concreta da abertura de bilheteira (01/12); Sporting–Atlético 16/12 às 20h45, RTP/Sport TV, confirmado na agenda RTP e comunicação FPF noticiada pela Lusa. https://media.rtp.pt/rtpdesporto/futebol/taca-de-portugal-futebol/ . Horas não reconfirmadas dos restantes jogos omitidas.
+- **Imprensa:** três recortes novos de Filipa Reis (A Bola, 01/12, bilhetes), Bruno Roseiro (Observador, 02/12, contexto do Sporting) e Gil Talaia (Dia de Jogo, 06/12, Louletano no Restelo); sínteses originais e links, sem fotografias comerciais.
+- **Arquivo:** três Taças consecutivas do voleibol feminino 1981/82–1983/84, finais 3–1, 3–0, 3–2; palmarés https://www.atleticocp.pt/pt/palmares e histórico federativo https://fpvoleibol.pt/fpv/menu-voleibol/historico-taca-de-portugal/ .
+- **Figuras:** Lénio Neves, dois títulos consecutivos, 13 golos em 33 jogos 2022/23, golo na final do Jamor; entrevista e ficha https://www.zerozero.pt/jogador/lenio-neves/601912?epoca_id=152 .
+- **Memória:** Biblioteca de Alcântara — José Dias Coelho, antigo palacete Burnay, reabertura 05/10/2020. Não repetir como novidade.
+- **Regras:** contagem de cinco segundos em atraso deliberado de lateral ou pontapé de baliza, IFAB 2026/27. https://www.theifab.com/law-changes/latest/ .
+- **Saúde:** adutores e Copenhagen, ensaio Harøy 2019 (13,5% vs 21,3% problemas semanais) e revisão Quintana-Cepedal 2025 (RR 0,83, IC95% 0,41–1,68; certeza muito baixa). https://pubmed.ncbi.nlm.nih.gov/29891614/ e https://pubmed.ncbi.nlm.nih.gov/40827942/ .
+- **Mitos:** Copenhagen aumenta força com nuances; exercício único elimina risco (falso); toda dor inguinal vem dos adutores (falso, consenso Doha https://pubmed.ncbi.nlm.nih.gov/26031643/).
+- **Multimédia:** imagem licenciada do estádio de Mafra de 2015 (Cdmafra, CC BY-SA 4.0); gráficos originais, cartões de imprensa, linha temporal, comparação científica; vídeo cultural Palmeiras 28/11 ligado à origem e identificado fora da janela. Sem clipe específico Mafra validado, sem player fictício. Masthead tipográfico em vez de reproduzir emblema sem licença comprovada.
+- **HTML:** edicoes/2026-12-07.html, 15 capítulos; rascunho integral e dossier no ramo editorial; edição e índice em main, arquivo anterior preservado. Verificação de deploy separada.
