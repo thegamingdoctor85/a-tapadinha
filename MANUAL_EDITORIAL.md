@@ -1,6 +1,6 @@
 # A TAPADINHA — Manual Editorial e de Publicação Automática
 
-**Versão:** 1.0 · 23/11/2026  
+**Versão:** 1.1 · 28/12/2026  
 **Projeto:** Semanário digital independente sobre o Atlético Clube de Portugal  
 **Repositório:** `thegamingdoctor85/a-tapadinha` · ramo `main`  
 **Site:** https://a-tapadinha.netlify.app/  
@@ -60,7 +60,7 @@ Estrutura recomendada:
 4. **À Lupa:** lance, dinâmica de jogo ou situação tática suficientemente sustentada por vídeo, relato ou dados.
 5. **História e figuras:** episódio de arquivo e personalidade concreta para duas rubricas distintas, com fontes primárias ou credíveis.
 6. **Medicina:** um tema científico pertinente, links para estudos, conclusão possível e principais cautelas.
-7. **Multimédia:** fotografia/vídeo, URL direta, autoria/créditos, correspondência ao evento, permissão ou forma legítima de ligação/incorporação.
+7. **Multimédia e plano visual:** para cada história principal, procurar fotografias reais e fontes visuais específicas desde a pesquisa. Registar rubrica, imagem candidata e alternativa, URL direta, data/autoria/créditos, contexto, autorização/licença ou ligação legítima à origem. Identificar lacunas antes da redação.
 8. **Novidade:** comparação com `EDITORIAL_TEMAS.md` e temas a evitar.
 9. **Pendências:** factos a rever na segunda-feira; não tratá-los como confirmados.
 
@@ -113,6 +113,8 @@ Antes de escolher histórias, **ler** `EDITORIAL_TEMAS.md` e consultar os HTML j
 - Priorizar **imagens reais, recentes e verificadas** do clube, jogos, estádio, protagonistas e arquivo histórico. Identificar claramente imagens de arquivo e a respetiva data quando conhecida.
 - Antes de incorporar uma imagem, verificar que corresponde ao evento ou pessoa, que o `src` abre e que existem direitos ou autorização adequados de utilização. Uma fotografia encontrada na web **não está automaticamente autorizada** a ser republicada.
 - Quando não houver permissão, utilizar **ligação direta à galeria oficial**, imagem autorizada alternativa, emblema autorizado ou recurso gráfico original. Nunca simular fotografias documentais de acontecimentos reais.
+- **Reforço visual permanente (28/12/2026):** a revista deve voltar a ser uma revista ilustrada, e não um conjunto de artigos predominantemente textuais. Planear imagens logo na pesquisa, com objetivo editorial de **6–10 fotografias documentais distintas incorporadas por edição**, quando haja material legítimo e pertinente. Distribuí-las ao longo da revista (capa, semana do Atlético, clube/imprensa, Arquivo, Figuras e Memória da Bancada), sem concentrar todo o material na capa. Sempre que possível acompanhar cada peça principal com uma fotografia contextualizada e legenda. Não contar logótipos, tabelas, cartões tipográficos, imagens repetidas ou gráficos como fotografias.
+- Procurar ativamente fontes alternativas: galerias oficiais autorizadas, fotografias com licença compatível, arquivos municipais e Hemeroteca, Wikimedia Commons e acervos em domínio público. Distinguir fotografia da semana, fotografia de arquivo e ilustração. Gráficos, esquemas, ilustrações originais identificadas como tal e cartões de ligação a vídeos complementam as fotografias, não as substituem sistematicamente. Nunca inventar uma fotografia, copiar material sem direitos ou introduzir imagens irrelevantes apenas para atingir um número. Se a meta não puder ser cumprida, verificar alternativas e registar a limitação no relatório privado em vez de encher espaço.
 - Para YouTube, confirmar **ID, URL, equipas e data**. Incorporar responsivamente por `youtube-nocookie.com/embed/ID` **apenas quando a incorporação estiver permitida**; incluir título, `loading="lazy"`, opção para abrir na origem e fallback.
 - Para Canal 11, Instagram, Facebook ou outros sem incorporação legítima, usar cartão visual e **link direto** para a página/vídeo correto, nunca uma falsa reprodução.
 - Não copiar ou hospedar transmissões protegidas, contornar autenticação, licenças ou paywalls.
@@ -182,6 +184,8 @@ Procedimento de publicação:
 - [ ] Template de 09/11 efetivamente consultado e respeitado.
 - [ ] Capa, emblema, identidade cromática, paginação e conteúdo visual com qualidade equivalente.
 - [ ] Fotografias/vídeos autênticos, relevantes, autorizados ou ligados legitimamente à origem.
+- [ ] Plano visual executado: contar fotografias documentais distintas incorporadas (objetivo 6–10, conforme disponibilidade legítima); verificar distribuição por rubricas, variedade, legendas e créditos. Se houver menos, procurar alternativas antes da publicação e explicar eventuais lacunas no relatório privado. Não contar imagens repetidas, emblemas, tabelas ou cartões tipográficos como fotografias.
+- [ ] Revisão visual efetiva em telemóvel: imagens legíveis, ritmo entre texto e fotografia, sem longas sucessões de capítulos exclusivamente textuais quando existem recursos legítimos.
 - [ ] URLs de imagem, vídeo e links verificados; sem players ou espaços vazios.
 - [ ] Legibilidade e navegação verificadas em ecrã pequeno, na medida em que as ferramentas disponíveis o permitam.
 - [ ] Sem erros grosseiros de HTML, problemas de codificação ou secções cortadas.
@@ -202,6 +206,7 @@ A mensagem ao utilizador deve ser curta e útil, contendo:
 
 - edição e semana coberta;
 - 3–5 destaques editoriais;
+- número de fotografias documentais distintas incorporadas e eventuais lacunas visuais relevantes, sem contar gráficos ou emblemas;
 - ligação pública direta **apenas se verificada**;
 - estado separado de **dossier**, **commit GitHub**, **índice/arquivo** e **deploy Netlify**;
 - problema concreto e ação necessária, apenas se houver falha.
